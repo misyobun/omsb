@@ -44,37 +44,31 @@ const { heading, posts } = Astro.props
 </div>
 
 <style>
+  .blog-posts-link {
+    padding: 16px;
+    border-radius: 6px;
+    background: var(--surface);
+  }
   h2 {
-    margin: 0 0 16px;
-    font-size: 11px;
+    margin: 0 0 12px;
+    font-size: 14px;
     font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
   }
   ul {
     list-style: none;
-    counter-reset: posts;
     padding: 0;
-    margin: 0 0 32px;
+    margin: 0;
   }
-  li {
-    counter-increment: posts;
-    display: flex;
-    gap: 12px;
-    padding: 14px 0;
-    border-bottom: 1px solid var(--line);
-  }
-  li::before {
-    content: counter(posts, decimal-leading-zero);
-    font: 10px var(--font-mono);
-    color: var(--accent);
-    padding-top: 4px;
+  li + li {
+    margin-top: 12px;
   }
   a {
     display: block;
-    font-size: 13px;
-    line-height: 1.7;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  a:hover {
+    text-decoration: underline;
   }
   a span {
     margin-right: 4px;

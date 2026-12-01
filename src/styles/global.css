@@ -1,18 +1,18 @@
 :root {
-  --bg: #f7f6f2;
-  --surface: #eeede7;
-  --fg: #242822;
-  --muted: #696d63;
-  --accent: #b94024;
-  --line: #d9dcd2;
-  --accents-1: #484e43;
-  --accents-2: #696d63;
-  --accents-3: #696d63;
-  --geist-foreground: #242822;
-  --geist-success: #466a46;
-  --anchor-border: #a9afa0;
-  --hr-border: #d9dcd2;
-  --input-bg: #fffefa;
+  --bg: #ffffff;
+  --surface: #f6f8fa;
+  --fg: #1f2328;
+  --muted: #59636e;
+  --accent: #0969da;
+  --line: #d1d9e0;
+  --accents-1: #0969da;
+  --accents-2: #59636e;
+  --accents-3: #59636e;
+  --geist-foreground: #1f2328;
+  --geist-success: #1a7f37;
+  --anchor-border: #0969da;
+  --hr-border: #d1d9e0;
+  --input-bg: #ffffff;
   --radius: 6px;
   --gap-quarter: 0.25rem;
   --gap-half: 0.5rem;
@@ -60,8 +60,8 @@ button {
   outline-offset: 5px;
 }
 ::selection {
-  background: #edd2bc;
-  color: #242822;
+  background: #b6e3ff;
+  color: #1f2328;
 }
 img {
   max-width: 100%;
@@ -70,13 +70,13 @@ h1,
 h2,
 h3 {
   line-height: 1.45;
-  letter-spacing: -0.025em;
+  letter-spacing: normal;
 }
 p,
 ul,
 ol {
   font-size: 1rem;
-  line-height: 1.95;
+  line-height: 1.7;
 }
 ul,
 ol {
@@ -99,7 +99,7 @@ code {
   padding: 0.2em 0.35em;
   border-radius: 4px;
   background: var(--surface);
-  color: #a43d29;
+  color: #1f2328;
 }
 hr {
   height: 1px;

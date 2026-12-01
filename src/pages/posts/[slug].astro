@@ -101,8 +101,8 @@ if (post.FeaturedImage && post.FeaturedImage.Url) {
 >
   <div slot="main" class={styles.main}>
     <div class={styles.post}>
-      <PostDate post={post} />
       <PostTitle post={post} enableLink={false} />
+      <PostDate post={post} />
       <PostTags post={post} />
       <PostBody blocks={blocks} />
 

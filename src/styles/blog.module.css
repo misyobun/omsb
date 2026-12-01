@@ -15,7 +15,7 @@
 .sectionHeading h2 {
   font-size: 22px;
   margin: 0;
-  letter-spacing: -0.04em;
+  letter-spacing: normal;
 }
 .sectionHeading span {
   color: var(--muted);
@@ -31,27 +31,25 @@
   margin-top: 40px;
 }
 .post {
-  max-width: 760px;
+  max-width: 100%;
   margin: 0 auto;
 }
 .post > :global(.post-title) {
-  font-size: clamp(28px, 3.8vw, 44px);
-  line-height: 1.4;
-  margin: 16px 0 24px;
-  letter-spacing: -0.04em;
+  font-size: 32px;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  letter-spacing: normal;
 }
 .post > :global(.post-tags) {
-  margin-bottom: 40px;
+  margin-bottom: 24px;
 }
 .post :global(.post-body) {
   font-size: 16px;
-  line-height: 1.95;
+  line-height: 1.7;
 }
-.post :global(.post-body h2),
-.post :global(.post-body h3),
-.post :global(.post-body h4),
-.post :global(.post-body h5) {
-  margin-top: 2.5rem;
+.post > :global(.post-date) {
+  display: block;
+  margin-bottom: 16px;
 }
 .post footer {
   margin-top: 48px;
@@ -61,7 +59,7 @@
 .aside {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 16px;
 }
 @media (max-width: 520px) {
   .grid {
@@ -70,5 +68,11 @@
   }
   .sectionHeading h2 {
     font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .post > :global(.post-title) {
+    font-size: 26px;
   }
 }

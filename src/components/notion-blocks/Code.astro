@@ -78,11 +78,12 @@ const grammer =
   .code {
     display: block;
     width: 100%;
-    margin-bottom: 0.6rem;
+    margin: 16px 0;
   }
   .code > div {
-    background: rgb(247, 246, 243);
+    background: #272822;
     border-radius: var(--radius);
+    overflow: hidden;
   }
   .code > div div {
     display: flex;
@@ -90,41 +91,35 @@ const grammer =
   }
   .code button.copy {
     display: block;
-    width: 4rem;
+    margin: 8px 8px 0;
+    padding: 4px 8px;
     border: 0;
     border-radius: var(--radius);
-    background-color: rgba(227, 226, 224, 0.5);
-    color: var(--fg);
-    line-height: 1.2rem;
+    background: #45463e;
+    color: #f8f8f2;
+    line-height: 1.5;
     cursor: pointer;
   }
   .code pre {
     display: block;
     overflow: auto;
-    padding: 0.8rem 2rem 2rem;
-    font-size: 0.9rem;
-    line-height: 1.2rem;
+    padding: 16px;
+    font-size: 14px;
+    line-height: 1.5;
     white-space: pre;
-    width: 100px;
-    min-width: 100%;
-    overflow-x: auto;
-    &::-webkit-scrollbar {
-      height: 10px;
-    }
-    &::-webkit-scrollbar-thumb {
-      background: rgb(211, 209, 203);
-    }
-    &::-webkit-scrollbar-track {
-      background: rgb(237, 236, 233);
-    }
-  }
-  .code pre.mermaid {
-    padding: 2rem;
+    width: 100%;
+    min-width: 0;
+    color: #f8f8f2;
   }
   .code pre code {
-    color: var(--fg);
+    color: inherit;
+    font-size: inherit;
     padding: 0;
-    background: rgb(247, 246, 243) !important;
+    background: transparent;
     border-radius: 0;
+  }
+  .code pre.mermaid {
+    background: var(--surface);
+    color: var(--fg);
   }
 </style>
